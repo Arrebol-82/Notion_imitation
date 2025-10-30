@@ -1,0 +1,207 @@
+@font-face {
+  font-family: NotionInter;
+  src: url(/woff/NotionInter-Regular.d069d01f.woff2) format("woff2"), url(/woff/NotionInter-Regular.038ac6df.woff) format("woff");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap
+}
+
+@font-face {
+  font-family: NotionInter;
+  src: url(/woff/NotionInter-Italic.f2d6dde8.woff2) format("woff2"), url(/woff/NotionInter-Italic.29cc730e.woff) format("woff");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap
+}
+
+@font-face {
+  font-family: NotionInter;
+  src: url(/woff/NotionInter-Medium.be3a966c.woff2) format("woff2"), url(/woff/NotionInter-Medium.38721821.woff) format("woff");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap
+}
+
+@font-face {
+  font-family: NotionInter;
+  src: url(/woff/NotionInter-MediumItalic.3de72938.woff2) format("woff2"), url(/woff/NotionInter-MediumItalic.d433c2e8.woff) format("woff");
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap
+}
+
+@font-face {
+  font-family: NotionInter;
+  src: url(/woff/NotionInter-SemiBold.23bbd38a.woff2) format("woff2"), url(/woff/NotionInter-SemiBold.a7e19577.woff) format("woff");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap
+}
+
+@font-face {
+  font-family: NotionInter;
+  src: url(/woff/NotionInter-SemiBoldItalic.11a7eda6.woff2) format("woff2"), url(/woff/NotionInter-SemiBoldItalic.1bf35f1b.woff) format("woff");
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap
+}
+
+@font-face {
+  font-family: NotionInter;
+  src: url(/woff/NotionInter-Bold.0bc32f4e.woff2) format("woff2"), url(/woff/NotionInter-Bold.7304495d.woff) format("woff");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap
+}
+
+@font-face {
+  font-family: NotionInter;
+  src: url(/woff/NotionInter-BoldItalic.af99754d.woff2) format("woff2"), url(/woff/NotionInter-BoldItalic.f3a46997.woff) format("woff");
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap
+}
+
+@font-face {
+  font-family: Lyon Text;
+  src: url(/woff/LyonText-Regular-Web.d7bfb4be.woff2) format("woff2"), url(/woff/LyonText-Regular-Web.2cefb6ff.woff) format("woff");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap
+}
+
+@font-face {
+  font-family: Lyon Text;
+  src: url(/woff/LyonText-RegularItalic-Web.f823179b.woff2) format("woff2"), url(/woff/LyonText-RegularItalic-Web.fa2b7345.woff) format("woff");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap
+}
+
+@font-face {
+  font-family: Lyon Text;
+  src: url(/woff/LyonText-Bold-Web.98529464.woff2) format("woff2"), url(/woff/LyonText-Bold-Web.63193098.woff) format("woff");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap
+}
+
+@font-face {
+  font-family: Lyon Text;
+  src: url(/woff/LyonText-BoldItalic-Web.8907ab5f.woff2) format("woff2"), url(/woff/LyonText-BoldItalic-Web.fa5375df.woff) format("woff");
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap
+}
+
+@font-face {
+  font-family: iA Writer Mono;
+  src: url(/woff/iAWriterMonoS-Regular.bf09337b.woff2) format("woff2"), url(/woff/iAWriterMonoS-Regular.7554f0d4.woff) format("woff");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap
+}
+
+@font-face {
+  font-family: iA Writer Mono;
+  src: url(/woff/iAWriterMonoS-Italic.176fc5a8.woff2) format("woff2"), url(/woff/iAWriterMonoS-Italic.8eb35e9b.woff) format("woff");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap
+}
+
+@font-face {
+  font-family: iA Writer Mono;
+  src: url(/woff/iAWriterMonoS-Bold.a8b41a99.woff2) format("woff2"), url(/woff/iAWriterMonoS-Bold.bbe5a5e6.woff) format("woff");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap
+}
+
+@font-face {
+  font-family: iA Writer Mono;
+  src: url(/woff/iAWriterMonoS-BoldItalic.12c55f12.woff2) format("woff2"), url(/woff/iAWriterMonoS-BoldItalic.215d7c93.woff) format("woff");
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap
+}
+
+@font-face {
+  font-family: Permanent Marker;
+  src: url(/woff/permanent-marker.18b85f55.woff) format("woff");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap
+}
+
+@font-face {
+  font-family: NotionInter;
+  src: url(/woff/NotionInter-Regular-i18n.4c3206e4.woff2) format("woff2"), url(/woff/NotionInter-Regular-i18n.7e295069.woff) format("woff");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: u+0300-036f, u+00c0-00ff, u+0100-017f, u+1ea0-1ef9
+}
+
+@font-face {
+  font-family: NotionInter;
+  src: url(/woff/NotionInter-Italic-i18n.44620e58.woff2) format("woff2"), url(/woff/NotionInter-Italic-i18n.b1e5fe40.woff) format("woff");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: u+0300-036f, u+00c0-00ff, u+0100-017f, u+1ea0-1ef9
+}
+
+@font-face {
+  font-family: NotionInter;
+  src: url(/woff/NotionInter-Medium-i18n.f0b1a5fc.woff2) format("woff2"), url(/woff/NotionInter-Medium-i18n.5a62ec46.woff) format("woff");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  unicode-range: u+0300-036f, u+00c0-00ff, u+0100-017f, u+1ea0-1ef9
+}
+
+@font-face {
+  font-family: NotionInter;
+  src: url(/woff/NotionInter-MediumItalic-i18n.2fe0b3fe.woff2) format("woff2"), url(/woff/NotionInter-MediumItalic-i18n.bfcddf65.woff) format("woff");
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  unicode-range: u+0300-036f, u+00c0-00ff, u+0100-017f, u+1ea0-1ef9
+}
+
+@font-face {
+  font-family: NotionInter;
+  src: url(/woff/NotionInter-SemiBold-i18n.5e5b5908.woff2) format("woff2"), url(/woff/NotionInter-SemiBold-i18n.304cb124.woff) format("woff");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  unicode-range: u+0300-036f, u+00c0-00ff, u+0100-017f, u+1ea0-1ef9
+}
+
+@font-face {
+  font-family: NotionInter;
+  src: url(/woff/NotionInter-SemiBoldItalic-i18n.78183d16.woff2) format("woff2"), url(/woff/NotionInter-SemiBoldItalic-i18n.800dd100.woff) format("woff");
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  unicode-range: u+0300-036f, u+00c0-00ff, u+0100-017f, u+1ea0-1ef9
+}
+
+@font-face {
+  font-family: NotionInter;
+  src: url(/woff/NotionInter-Bold-i18n.38b709fc.woff2) format("woff2"), url(/woff/NotionInter-Bold-i18n.2aa1f67c.woff) format("woff");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: u+0300-036f, u+00c0-00ff, u+0100-017f, u+1ea0-1ef9
+}
+
+@font-face {
+  font-family: NotionInter;
+  src: url(/woff/NotionInter-BoldItalic-i18n.7ddacb60.woff2) format("woff2"), url(/woff/NotionInter-BoldItalic-i18n.4499f285.woff) format("woff");
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: u+0300-036f, u+00c0-00ff, u+0100-017f, u+1ea0-1ef9
+}
